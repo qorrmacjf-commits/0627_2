@@ -18,7 +18,7 @@ export async function POST(req: Request) {
 
     // Gemini AI 모델 초기화
     const genAI = new GoogleGenerativeAI(apiKey);
-    const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
+    const model = genAI.getGenerativeModel({ model: "gemini-flash-latest" });
 
     // AI에게 전달할 프롬프트 (요청 지시문)
     const prompt = `
